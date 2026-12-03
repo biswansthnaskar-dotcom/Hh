@@ -1,0 +1,6 @@
+{
+  "name": "The Last Watchtower",
+  "description": "A first-person 3D psychological horror survival game set in an isolated storm-swept pine forest and wooden fire lookout tower.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
